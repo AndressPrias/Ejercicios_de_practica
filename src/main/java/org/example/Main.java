@@ -6,7 +6,7 @@ import java.util.Scanner;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-
+        /*
         //Ejercicio #1 - mostrar un mensaje
 
         System.out.println("Hola, estoy aprendiendo lógica de programación");
@@ -65,6 +65,50 @@ public class Main {
         } else{
             System.out.println("El numero es impar");
         }
+
+        //Ejercicio #6 - Contar de 1 a 5
+
+        int contador = 1;
+        while (contador <= 5) {
+
+            System.out.println("El numero es " + contador);
+            contador++;
+        }
+
+
+        //ejercicio #7 - sumar 5 numeros ingresados por el usuario
+
+        int suma = 0;
+        int numero;
+        Scanner input = new Scanner(System.in);
+
+        System.out.println("digita 5 numeros, para realizar una suma ");
+
+        for (int i = 0;i<5;i++){
+            System.out.println("ingrese el numero " + (i+1) + ": " );
+            numero = input.nextInt();
+            suma = suma + numero;
+        }
+        System.out.println("el resultado de la suma es: " + suma);
+        */
+
+        //Ejercicio 8: Tabla de multiplicar de un número
+
+        int numero;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("ingrese el numero de la tabla a multiplicar");
+        numero = sc.nextInt();
+
+        System.out.println("TABLA DE MULTIPLICAR DEL "+ numero + ": ");
+
+        for (int i = 0; i < 10; i++) {
+            System.out.println(numero + " X " + i + " = " + numero * i);
+        }
+
+
+
+
+
 
 
 
